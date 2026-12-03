@@ -181,8 +181,9 @@
 
 .contact-socials {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
+  gap: 12px 28px;
   padding-top: 17px;
 }
 

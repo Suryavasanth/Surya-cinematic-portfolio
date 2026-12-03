@@ -232,6 +232,14 @@ function Contact() {
                   className="contact-social-link">
                   LINKEDIN <span>↗</span>
                 </a>
+
+                <a
+                  href="https://surya-portfolio-ruddy.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="contact-social-link">
+                  PROFESSIONAL PORTFOLIO <span>↗</span>
+                </a>
               </div>
             </div>
 
